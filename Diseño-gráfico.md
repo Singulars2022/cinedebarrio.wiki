@@ -1,0 +1,1 @@
+[Carpeta](https://drive.google.com/drive/folders/1kHvggXWzxHOSlghWVQc4aDP2vpeEYg6K) con recursos de diseño: HTML, CSS, imágenes de fondo, prototipo gráfico, etc.
