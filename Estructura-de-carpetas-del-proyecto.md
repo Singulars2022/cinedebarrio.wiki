@@ -35,6 +35,5 @@ Van las páginas de una app que no son componentes en sí. Tipo:
 - Contáctanos (esta página podría tener dentro un componetne FormContact.vue)
 - Instrucciones
 - Ayuda
-- 
 
 
