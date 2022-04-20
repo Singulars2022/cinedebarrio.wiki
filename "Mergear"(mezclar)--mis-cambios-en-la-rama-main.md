@@ -2,7 +2,7 @@
 
 1. git switch main
 2. git pull (no debería haber conflictos)
-3. git switch main
+3. git switch MI-ISSUE
 4. git merge main
 5. Ir al icono de Git de Visual Studio e ir resolviendo los conflictos. Escoger para cada conflicto con qué versión del código me quedo
 6. git add .
