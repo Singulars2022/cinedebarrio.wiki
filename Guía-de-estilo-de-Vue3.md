@@ -20,3 +20,4 @@ props: {
 
 - Todos los v-for tienen que tener un :key 
 - No se puede usar v-for y v-if juntos. Usar <template> o un computed property
+- Usar scoped styles en todos los componentes
