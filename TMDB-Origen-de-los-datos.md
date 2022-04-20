@@ -1,4 +1,3 @@
-# TMDB
 ## Explicación de la api
 Es una api que nos permite varias formas de hacer peticiones para obtener películas.
 Nos permite también crear listas donde contener las películas que nos interesan.
