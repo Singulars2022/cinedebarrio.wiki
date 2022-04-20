@@ -20,3 +20,21 @@ Aquí van todos los recursos "publicos" que deben poder ser accedidos desde el n
 
 Podemos a partir si lo estimaís necesario crear subcarpetas dentro de assets, para organizar todos recursos.  
 
+## Componentes
+
+Van todos nuestros componentes .vue
+
+### UX
+
+Típicamente van los componentes reutilizables con muy poca lógica, y que son elementos de interfaz de usuario que cumplen un cometido específico. Algunos ejemplos: los botones de nuestra app, un modal, toasts, pop up, badges.
+
+### pages
+
+Van las páginas de una app que no son componentes en sí. Tipo:
+
+- Contáctanos (esta página podría tener dentro un componetne FormContact.vue)
+- Instrucciones
+- Ayuda
+- 
+
+
