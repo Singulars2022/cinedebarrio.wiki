@@ -4,7 +4,7 @@ Nos permite también crear listas donde contener las películas que nos interesa
 
 **API KEY PARA TMDB:**  42f1941bec5c4006006323f020c28fa5
 
-## Forma de proceder
+## Listas en TMDB
 Hemos creado una lista que contiene películas clásicas del cine español, de esta manera haciendo una petición a la lista podemos obtener las películas que necesitamos.
 [Lista de películas de cinedebarrio](https://www.themoviedb.org/list/8199288?language=es)
 
@@ -20,12 +20,12 @@ async function getDataMovies(){
 getDataMovies();
 ````
 ## Obtener imágenes y videos
-Enlace a TMDB para obtener mas datos para una sola pelicula.
+Enlace a TMDB para obtener mas datos para una sola película.
 Esto nos sirve para obtener imágenes y videos
 En imágenes puede haber:
- - Frames de la pelicula
- - Poster de la pelicula
- - Logos de la pelicula
+ - Frames de la película
+ - Poster de la película
+ - Logos de la película
 
 Los videos son mas extraños porque están deconstruidos:
 **Importante**
