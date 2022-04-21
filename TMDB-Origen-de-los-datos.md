@@ -26,10 +26,12 @@ En imágenes puede haber:
  - Frames de la pelicula
  - Poster de la pelicula
  - Logos de la pelicula
+
 Los videos son mas extraños porque están deconstruidos:
 **Importante**
  - Site -> YouTube/Vimeo.
  - Key -> Key del video que intentamos cargar.
+
 _Hay que construir estas url con la información que nos dan._
 ```` Javascript
 async getFilmData(){      
