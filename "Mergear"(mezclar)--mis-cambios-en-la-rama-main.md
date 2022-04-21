@@ -1,5 +1,6 @@
 # POV: Quiero introducir mis cambios de mi rama local a la rama de main
 
+0. Antes de empezar comitear todos los cambios.
 1. git switch main
 2. git pull (no debería haber conflictos)
 3. git switch MI-ISSUE
