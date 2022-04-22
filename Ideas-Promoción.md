@@ -1,7 +1,8 @@
-- Promoción?
 - Carmen: podrías llevarnos a un casal d’avis per provar la app?
 - Alguna red social anunciar la promoción del curso Singulars 2022
-    - Grupo Linkedin
+    - Grupo Linkedin: https://www.linkedin.com/groups/12653166/
     - [https://www.tiktok.com/@tenderapp/video/6925496377594170630?is_copy_url=1&is_from_webapp=v1](https://www.tiktok.com/@tenderapp/video/6925496377594170630?is_copy_url=1&is_from_webapp=v1)
 - Webs de residencia, enviar mail diciendo si pueden probar el proyecto para la siguiente semana? Dar feedback. Redactar el mail y compartir para dar feedback. Presentación, de qué va el proyecto, etc.
+  - Hablar con Laura sobre esto
 - Oscar: hoy intento contactar directamente con el responsable del casal. Podría presentarle el miercoles por la tarde. 
+   - Le han pasado mi móvil a la responsable de los abuelos
